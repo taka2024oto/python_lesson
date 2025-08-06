@@ -121,6 +121,11 @@ scores_2 = {"数学":82,
 # result = text2art("変換したいテキスト ")
 # print(result)
 
+# 外部ライブラリqrcode
+# import qrcode
+# img = qrcode.make("URL")
+# img.save("保存するファイル名.png")
+
 
 # with文 open(他ファイルの操作)
 # doc.txtに文字列を書き込む
